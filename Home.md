@@ -1,1 +1,1 @@
-Welcome to the caveman-linux wiki!
+Welcome to the official Caveman Linux documentation board!
