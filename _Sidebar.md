@@ -2,3 +2,4 @@
 - [Installation Guide](./InstallationGuide)
 - [Frequently Asked Questions](./FrequentlyAskedQuestions)
 - [How To](./HowTo)
+   - [Gaming]
