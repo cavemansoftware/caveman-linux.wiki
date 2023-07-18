@@ -1,4 +1,4 @@
 - [Home](./Home)
 - [Installation Guide](./InstallationGuide)
-- [Frequently Asked Questions](./FAQ)
+- [Frequently Asked Questions](./FrequentlyAskedQuestions)
 - [How To](./HowTo)
